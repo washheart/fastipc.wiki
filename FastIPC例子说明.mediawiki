@@ -1,0 +1,9 @@
+#首先需要编译好TestFastIPCServer、TestFastIPCClient、FastIPC三个项目
+#单击TestFastIPCServer后启动服务端。此时，服务端会进行一下操作：
+##创建Server。这一步可以更改下blockSize以便验证数据分段传输。
+##启动客户端（在TestFastIPCServer.exe所在目录的TestFastIPCClient.exe并启动）
+#客户端自动启动后，会执行一下操作：
+##从命令行解析serverName和blockSize参数
+##创建客户端
+##创建客户端的服务端(S2)，以便接收TestFastIPCServer发送的数据
+#界面操作：服务端和客户端的界面是一样的（除了标题）。通过“发送消息”按钮进行数据的发送。
